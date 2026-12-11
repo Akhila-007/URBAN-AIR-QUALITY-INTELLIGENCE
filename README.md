@@ -96,33 +96,12 @@ Visualisation techniques include box plots, bar charts, point plots, range plots
 7. **Pollutant relationships:** PM2.5 and PM10 showed a strong positive Pearson correlation (0.84).
 8. **Meteorological association:** Wind speed and PM10 showed a negative Pearson correlation (-0.31), suggesting a possible association with pollutant dispersion.
 
-## Overall Relative Pollution Ranking
-
-The composite score is calculated by applying min-max normalisation to city-wise average concentrations of PM2.5, PM10, NO2, SO2, CO and OZONE, then taking their equally weighted mean.
-
-| Rank | City | Composite score (0–1) |
-| ---: | --- | ---: |
-| 1 | Delhi | 0.833 |
-| 2 | Shillong | 0.315 |
-| 3 | Bengaluru | 0.314 |
-| 4 | Thiruvananthapuram | 0.225 |
-
-```text
-Delhi                 █████████████████  0.833
-Shillong              ██████             0.315
-Bengaluru             ██████             0.314
-Thiruvananthapuram    ████▌              0.225
-```
-
-> This is an exploratory relative score, not an official Air Quality Index (AQI) or a health-risk measure. Shillong and Bengaluru have nearly identical scores, and Shillong's limited data coverage makes their ranking difference inconclusive.
-
 ## Limitations
 
 - The three-month study period does not capture full annual or seasonal patterns.
 - Missing observations and unequal data coverage, particularly in Shillong, may bias comparisons.
 - IQR-based treatment may exclude genuine extreme pollution events; median imputation may reduce natural variability.
 - Selected monitoring stations may not represent entire cities.
-- Correlations do not establish causal relationships.
 - The composite score depends on the selected cities, pollutants and equal-weight normalisation methodology.
 
 ## Recommendations and Future Scope
